@@ -1,0 +1,17 @@
+python-dotenv
+aiohttp
+beautifulsoup4
+langchain
+langchain_community
+langchain_groq
+langchain_cohere
+faiss-cpu
+numpy
+argparse
+tqdm
+gravixlayer
+sentence-transformers
+lxml
+fastapi          
+uvicorn[standard] 
+httpx
